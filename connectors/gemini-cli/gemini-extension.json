@@ -1,0 +1,22 @@
+{
+  "name": "quickstage",
+  "version": "0.2.8",
+  "description": "Virtual staging with per-photo style notes, furnished-room choices and next steps after delivery.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "quickstage": {
+      "httpUrl": "https://www.quickstage.io/api/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "quickstage-native",
+        "scopes": [
+          "quickstage:read",
+          "quickstage:stage"
+        ],
+        "audiences": [
+          "https://www.quickstage.io/api/mcp"
+        ]
+      }
+    }
+  }
+}

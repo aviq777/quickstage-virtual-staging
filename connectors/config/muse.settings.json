@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quickstage": {
+      "type": "streamable-http",
+      "url": "https://www.quickstage.io/api/mcp"
+    }
+  }
+}

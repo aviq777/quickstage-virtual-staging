@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "quickstage": {
+      "url": "https://www.quickstage.io/api/mcp"
+    }
+  }
+}

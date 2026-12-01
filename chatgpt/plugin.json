@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quickstage",
+  "version": "0.2.8",
+  "description": "AI virtual staging for real-estate photos, with guided planning, style previews, QuickFix corrections and downloadable results.",
+  "homepage": "https://www.quickstage.io/integrations/chatgpt",
+  "keywords": [
+    "virtual staging",
+    "AI virtual staging",
+    "real estate",
+    "listing photos",
+    "QuickFix"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "QuickStage",
+        "shortDescription": "AI virtual staging",
+        "longDescription": "QuickStage puts furniture into photos of empty rooms, so a vacant listing looks like a home. You send a real photo of the room and get the same room back, furnished in the style you chose. It works from your photo; it does not make up a room from a description.\n\nHow it works. Attach one photo or a whole listing and say what you want in your own words. When you are choosing a style, your assistant shows the compatible styles with a short description and a sample picture. Then it gives you one plan to approve: which photos, which style, and how many credits it will use. Nothing is staged until you say yes. Want short answers? Say \"Quick.\" Want to be walked through it? Say \"Take my time.\"\n\nAsk for what you want in the room. \"Add more plants.\" \"Use a queen bed.\" \"Keep the colors neutral.\" Your assistant sends a short style note, up to 300 characters, with an interior photo, and QuickStage follows it where it fits its staging rules. Notes shape the furniture and decor that is added; they do not change walls, windows, floors or fixtures.\n\nRooms that already have furniture. QuickStage keeps the furniture that is there and adds to the open space; it does not remove or swap existing furniture. Your assistant asks one plain question: keep everything, tidy up lightly, or also clear personal clutter, and whether anything should stay exactly as it is. Compare each result with the original.\n\nSame room, several photos (Multi-angle). Most rooms are photographed from two or three spots. Staged one at a time, each photo gets different furniture, and the room looks like three different rooms. With Multi-angle, you first see what to expect and the total credits. Then QuickStage furnishes one photo of the room, usually the widest view, and shows it to you. Once you approve that furniture, it places the same sofa, rug and tables in your other photos of that room, drawn the way each camera would see them. It is for empty rooms, 2 to 4 photos per room works best, and it is a close match, not a guaranteed identical one. Multi-angle appears when it is available for your connection.\n\nOutside photos. Curb Appeal freshens the lawn, sky and light. Twilight turns a daytime exterior into a dusk photo.\n\nFix it in plain words. \"Make the sofa smaller.\" \"Move the plant away from the doorway.\" That is a QuickFix. For a completed interior photo staged through this integration, your assistant finds the photo and stages it again with your correction. It uses an available QuickFix first; when none remain, it asks before using a staging credit, where your QuickStage email allows that. Other details can change.\n\nResize for your MLS. Ask for a copy sized for your MLS. Where the destination permits it, the copy can carry a \"Virtually Staged\" or \"Digitally Altered\" label. That copy uses no staging credits or QuickFixes, and your full-size photo stays as it was.\n\nCareful with your credits. Every request is confirmed before a credit is used. An interrupted request is looked up again, not started twice. Your assistant names the connected QuickStage email when it reports your balance or confirms your first plan.\n\nWhat you need. QuickStage here uses the staging credits on your QuickStage email, so connect with that email. Each approved photo uses one staging credit. Credits are added on QuickStage's website, not in this chat.\n\nEmpty rooms work best; furniture already in a photo may change. Compare each staged photo with the original and disclose virtual staging as your listing rules require. QuickStage does not guarantee exact image accuracy, certify MLS compliance or publish listings.",
+        "category": "Creativity",
+        "websiteURL": "https://www.quickstage.io/integrations/chatgpt",
+        "supportURL": "https://www.quickstage.io/integrations/chatgpt/support",
+        "privacyPolicyURL": "https://www.quickstage.io/integrations/chatgpt/privacy",
+        "termsOfServiceURL": "https://www.quickstage.io/terms",
+        "defaultPrompt": [
+          "Guide me step by step as I stage this listing photo.",
+          "Show me the staging styles with descriptions and previews.",
+          "Help me plan one style throughout or styles by room for this batch."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "developerName": "QuickStage"
+      },
+      "onboardingSkill": "./skills/stage-property-photo/SKILL.md",
+      "publication": {
+        "release_notes": "Style notes: ask for specific furniture or decor, such as more plants or a queen bed, and QuickStage follows it where it fits its staging rules. Rooms with furniture: one plain question about how much to tidy up and what to keep exactly as it is. A short welcome on your first message shows your QuickStage email and balances. After each delivery, one short offer of next steps: MLS sizing and the disclosure label, more photos, or a QuickFix.",
+        "countries": []
+      }
+    }
+  }
+}

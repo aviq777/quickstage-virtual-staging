@@ -1,0 +1,17 @@
+{
+  "name": "quickstage",
+  "description": "QuickStage plugins for Claude Code: AI virtual staging for real-estate listing photos.",
+  "owner": {
+    "name": "QuickStage",
+    "url": "https://www.quickstage.io"
+  },
+  "plugins": [
+    {
+      "name": "quickstage",
+      "source": "./plugins/quickstage",
+      "description": "Stage listing photos with your existing QuickStage credits: guided room and style choices, Curb Appeal and Twilight exteriors, QuickFix corrections and MLS-sized exports.",
+      "category": "design",
+      "tags": ["real-estate", "virtual-staging", "listing-photos", "mcp"]
+    }
+  ]
+}

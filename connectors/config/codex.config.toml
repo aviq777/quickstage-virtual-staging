@@ -1,0 +1,7 @@
+# Candidate, not yet proven against production. Merge into ~/.codex/config.toml,
+# then run: codex mcp login quickstage
+# Codex signs in with its own published client identity, which QuickStage trusts.
+[mcp_servers.quickstage]
+url = "https://www.quickstage.io/api/mcp"
+# Both are needed: without quickstage:stage the connection can read balances but cannot stage.
+scopes = ["quickstage:read", "quickstage:stage"]

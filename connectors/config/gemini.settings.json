@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "quickstage": {
+      "httpUrl": "https://www.quickstage.io/api/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "quickstage-native",
+        "scopes": [
+          "quickstage:read",
+          "quickstage:stage"
+        ],
+        "audiences": [
+          "https://www.quickstage.io/api/mcp"
+        ]
+      }
+    }
+  }
+}

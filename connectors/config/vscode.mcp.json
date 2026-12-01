@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "quickstage": {
+      "type": "http",
+      "url": "https://www.quickstage.io/api/mcp",
+      "oauth": {
+        "clientId": "quickstage-native"
+      }
+    }
+  }
+}
