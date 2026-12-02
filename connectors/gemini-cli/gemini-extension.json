@@ -1,6 +1,6 @@
 {
   "name": "quickstage",
-  "version": "0.2.8",
+  "version": "0.2.10",
   "description": "Virtual staging with per-photo style notes, furnished-room choices and next steps after delivery.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

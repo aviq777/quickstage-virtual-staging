@@ -25,6 +25,7 @@ change. Review against the original and disclose virtual staging as required.
 Do not claim exact room fidelity or guaranteed listing-rule compliance. Billing
 and subscription changes happen on QuickStage, outside these tools.
 
-For any staging, QuickFix or listing-export request, use this extension's
-`stage-property-photo` skill. It carries the full step-by-step workflow and is
-generated from the ChatGPT plugin's skill; do not edit it by hand.
+For any staging, QuickFix, photo-check or listing-export request, use this
+extension's skills: `stage-property-photo`, `fix-staged-photo`, `stage-room-set`,
+`prepare-photo` and `prepare-listing-photos`, which share `skills/_shared/RULES.md`.
+They are generated from the ChatGPT plugin's skills; do not edit them by hand.

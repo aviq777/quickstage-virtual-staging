@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quickstage",
-  "version": "0.2.8",
+  "version": "0.2.10",
   "description": "AI virtual staging for real-estate photos, with guided planning, style previews, QuickFix corrections and downloadable results.",
   "homepage": "https://www.quickstage.io/integrations/chatgpt",
   "keywords": [
@@ -33,7 +33,7 @@
       },
       "onboardingSkill": "./skills/stage-property-photo/SKILL.md",
       "publication": {
-        "release_notes": "Style notes: ask for specific furniture or decor, such as more plants or a queen bed, and QuickStage follows it where it fits its staging rules. Rooms with furniture: one plain question about how much to tidy up and what to keep exactly as it is. A short welcome on your first message shows your QuickStage email and balances. After each delivery, one short offer of next steps: MLS sizing and the disclosure label, more photos, or a QuickFix.",
+        "release_notes": "International styles: six new interior styles for homes outside the US come with 0.2.10, available in ChatGPT once enabled after publication. QuickStage suggests American or international styles from the country of the property, the photos or your language, and any style you name always wins.",
         "countries": []
       }
     }

@@ -1,7 +1,7 @@
 {
   "name": "quickstage",
   "displayName": "QuickStage",
-  "version": "0.2.8",
+  "version": "0.2.10",
   "description": "AI virtual staging for real-estate listing photos. Connects Claude Code to the hosted QuickStage server and adds guided skills for choosing photos, room types, styles, per-photo style notes and furnished-room choices, staging with your existing QuickStage credits, Curb Appeal and Twilight exteriors, QuickFix corrections and MLS-sized exports.",
   "author": {
     "name": "QuickStage",

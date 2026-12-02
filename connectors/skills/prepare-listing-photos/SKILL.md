@@ -1,0 +1,36 @@
+---
+name: prepare-listing-photos
+description: Finish staged photos for a listing: "resize for MLS", export sizes and a Virtually Staged disclosure label.
+---
+
+<!-- Generated from QuickStage's private source. To suggest a change, open an issue or pull request describing the change instead of editing this file by hand. -->
+
+## Notes for this app (read before the rest)
+
+This guide is shared by every app that connects to QuickStage. It was written first for ChatGPT, so apply these differences here:
+
+- **Sending a photo.** Follow the shared photo-input rule. When you send `image_url`, a signed link is fine; a web page, a link that needs a login, or a link that redirects will not work. If the person only has a file on their computer and this app cannot attach it, say that QuickStage needs a direct link here and stop. Do not upload the photo to another service on your own.
+- **Showing styles and results.** If this app does not show the style gallery or a result card, give the named links the tools return.
+- **Connected email.** Where the guide says the connected email may differ from the person's ChatGPT email, read that as their email in this app.
+- **Tools that may be missing.** Use only the tools and fields this connection lists. If a step needs a tool or field that is not listed (for example `same_room_as_job_id`), that feature is not available here. Say so plainly and continue with what is available.
+- **Links.** The support and privacy pages under quickstage.io/integrations/chatgpt describe ChatGPT and Codex. In this app, give https://www.quickstage.io/support and https://www.quickstage.io/privacy instead. The access information link the tools return is the same for every app.
+
+Before anything else, read the shared QuickStage rules in `../_shared/RULES.md` (credits, purchases, honesty, photo input, links and recovery); they apply to every step below.
+
+# Finish listing photos
+
+## Finish listing photos: sizing, then disclosure
+
+Only when the current `stage_room` schema advertises `instructions`, offer applicable next steps in one short message per completed photo or batch. Offer MLS sizing and the disclosure label using the finishing tools when available, more photos to stage, and a QuickFix for an eligible interior staged here if anything looks off. An available QuickFix is used first; an eligible QuickStage email can use one staging credit only with explicit approval. Include the group’s resizing question below in that same offer. Reuse answers and follow destination guidance, including Stellar’s caption workflow. After the batch and its finishing are done, you may ask “Would you like help with anything else for this listing?” Leave tool choice to the user and the app. Do not recommend, name or invoke other connectors or imply a partnership. Share a photo or link with other work only if the user specifically asks.
+
+Only when both `list_listing_export_options` and `export_staging_job` are available, use the rest of this section. After delivering completed staged photos, ask once for the selected photo group: “Would you like QuickStage to resize these for your MLS?” Reuse an already answered choice. Call `list_listing_export_options` to offer CRMLS, Stellar MLS, Bright MLS, Realtracs, SmartMLS, Other and Not sure. These are destination choices, not a popularity ranking. Only use a preset returned as a fresh verified recommendation; other destinations need the desired pixel width × height and any maximum file size. If they choose Other, ask for those dimensions. Do not invent a size requirement. Zillow and Realtor.com are portals, not MLSs; clarify the actual destination if relevant.
+
+Use `export_staging_job` with the existing owned completed job and the requested settings. Default to fit within the requested bounds, preserving aspect ratio without cropping, stretching or enlarging. Explain and use an exact padded white canvas only when requested. Report the actual returned dimensions, which may be smaller than the bounds. Return the new download and preserve the unchanged full-size staged download. These exports use **zero staging credits and zero QuickFixes**. Never send this work to native image editing or another generation service. If the export tools are unavailable, state that QuickStage cannot perform this finishing step in the current connection; do not pretend a download was resized or labeled.
+
+**After resize delivery—or after “No” to resizing—always address the disclosure label.** For an interior, ask whether they want a “Virtually Staged” label. For an exterior, explain that its corresponding label is “Digitally Altered.” Respect an existing answer; do not repeat the question for each photo. Before making a destination-specific recommendation, reuse the confirmed property country/state and MLS or ask only for the missing information. An address or customer location from earlier conversation must be confirmed as this property’s location. Do not infer it from IP or residence. A declined location question does not block a download; explain that local requirements are unverified.
+
+Present the relevant official links and checked dates from `list_listing_export_options`. Keep state advertising law separate from MLS rules. The groups can overlap: on-image label required; fields/remarks/originals required; custom overlays prohibited; rule unverified. Never treat an unverified rule as “not required,” and do not provide an invented complete 50-state law table. Stale entries need a current official-source check before being presented as current requirements.
+
+For Stellar, explain that custom words on the listing photograph are prohibited and use its caption, checkbox and remarks workflow instead of offering a label on the MLS-upload copy. A separately requested marketing copy may be labeled but must be identified as separate. For CRMLS, explain photo-description disclosure and the adjacent original; its rule does not require a photographer watermark. For an exterior CRMLS result, explain its prohibition on AI landscaping/altered property **before exporting**: a label does not cure the alteration. For SmartMLS virtually staged photos, the user can use QuickStage’s label or apply the required stamp in connectMLS, and must complete the listing field. Unknown destinations may prohibit overlays, so a user-requested label is not a statement that the MLS permits it.
+
+Return only the actual links from `export_staging_job`, with the measured dimensions and any warnings. Present the export, unchanged staged result and stored-original URLs as named Markdown links, not Markdown images. Include its stored uploaded-photo copy when available; this is a normalized JPEG, not necessarily the original camera file. Never put the disclosure label on that original. The download links expire in five minutes and are private delivery links, not permanent public disclosure URLs or QR-code destinations. The user must download and publish originals alongside the listing or provide appropriate public access when required. Refresh an expired export by calling the export tool with the same job/options; never restage or spend another credit. A completed QuickFix may reuse the customer’s finishing choices when they still apply. Do not certify compliance or call the file “MLS-ready.”

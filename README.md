@@ -2,7 +2,7 @@
 
 AI virtual staging for real-estate listing photos, as an MCP server and plugin for ChatGPT, Claude, Gemini, Codex, Cursor and more.
 
-QuickStage plugin version 0.2.8. This folder has the files that connect QuickStage to ChatGPT, Claude Code, Gemini CLI and other AI apps.
+QuickStage plugin version 0.2.10. This folder has the files that connect QuickStage to ChatGPT, Claude Code, Gemini CLI and other AI apps.
 
 ## What it does
 
@@ -13,13 +13,14 @@ QuickStage puts furniture into photos of empty rooms, so a vacant listing looks 
 ### Can
 
 - Check your credits and your QuickFix balance.
-- Show every style, with example photos, before you pick.
+- Show every style before you pick, with example photos of the core styles (international examples coming).
 - Stage a photo of a room with furniture and decor in the style you choose.
 - Brighten an outdoor photo (Curb Appeal) or turn it into an evening shot (Twilight).
 - Follow your wishes, like “add more plants” or “use a queen bed”.
 - Work with rooms that already have furniture: keep it, and tidy up as much as you choose.
 - Match the same furniture across 2 to 4 photos of one empty room (Multi-angle, available on eligible connections only).
 - Fix a staged room in plain words, like “make the sofa smaller” (QuickFix).
+- Check a photo before staging, using no credits: too small, dark, blurry or tinted.
 - Give you a download link for each finished photo. Ask for a fresh link any time.
 - Resize a finished photo for your MLS and add a “Virtually Staged” label, using no credits.
 - Ask before every credit it uses.
