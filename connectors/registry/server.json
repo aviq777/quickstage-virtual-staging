@@ -3,7 +3,7 @@
   "name": "io.quickstage/quickstage",
   "title": "QuickStage",
   "description": "Virtually stage property photos, compare styles, retrieve results, and prepare listing images.",
-  "version": "0.2.10",
+  "version": "0.2.11",
   "websiteUrl": "https://www.quickstage.io",
   "remotes": [
     {

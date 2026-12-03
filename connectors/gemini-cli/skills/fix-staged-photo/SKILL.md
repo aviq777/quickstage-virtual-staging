@@ -1,6 +1,6 @@
 ---
 name: fix-staged-photo
-description: Correct a photo QuickStage already staged in plain words: "make the sofa smaller", "move the plant", a QuickFix redo.
+description: 'Fix or correct a photo QuickStage already staged, in plain words: "make the sofa smaller", "move the plant", "remove the rug", a QuickFix.'
 ---
 
 <!-- Generated from QuickStage's private source. To suggest a change, open an issue or pull request describing the change instead of editing this file by hand. -->

@@ -1,6 +1,6 @@
 ---
 name: prepare-photo
-description: Check a photo before staging, free: "is this photo good enough", "this photo is too dark", blurry, low-resolution or colour cast photos.
+description: 'Free check before staging: "is this photo good enough", too dark, blurry, too small or off-color (colour cast) photos.'
 ---
 
 <!-- Generated from QuickStage's private source. To suggest a change, open an issue or pull request describing the change instead of editing this file by hand. -->

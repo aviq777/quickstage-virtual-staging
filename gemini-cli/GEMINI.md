@@ -27,5 +27,5 @@ and subscription changes happen on QuickStage, outside these tools.
 
 For any staging, QuickFix, photo-check or listing-export request, use this
 extension's skills: `stage-property-photo`, `fix-staged-photo`, `stage-room-set`,
-`prepare-photo` and `prepare-listing-photos`, which share `skills/_shared/RULES.md`.
+`prepare-photo`, `prepare-listing-photos` and `stage-whole-home`, which share `skills/_shared/RULES.md`.
 They are generated from the ChatGPT plugin's skills; do not edit them by hand.
